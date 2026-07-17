@@ -176,7 +176,6 @@
                     <label>Case Number</label>
                     <input-type>onebox</input-type>
                     <hint>Enter the Case Number</hint>
-                    <required>Case Number is mandatory</required>
                 </field>
             </row>
 
